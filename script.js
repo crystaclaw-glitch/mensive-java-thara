@@ -52,7 +52,11 @@ H.push(`<span class="chip r" style="--i:0">${days} DAYS WITH YOU</span>
 <button class="btn r" id="go" style="--i:4">BUKA CERITA KITA ♡</button>`);
 H.push(`<span class="kk r" style="--i:0">TENTANG KITA</span><h2 class="r" style="--i:1">BARU DUA BULAN, CERITANYA UDAH BANYAK.</h2>
 <div class="row r" style="--i:2"><div class="fr" id="fr"><img src="${C.photos.framed}" alt=""></div><div class="sts" id="sts"></div></div>
-<p class="sub r" style="--i:3">${T(C.aboutLong[0])}</p><button class="btn r" id="ab" style="--i:4">LANJUT BACA +</button>`);
+<p class="sub r" style="--i:3">${T(C.aboutLong[0])}</p>
+<p class="sub r" style="--i:3">${T(C.aboutLong[1])}</p>
+<p class="sub r" style="--i:3">Kalo diinget inget, dua bulan ini isinya macem macem. Ada hari yang rame banget sama cerita, ada juga yang cuma saling bales pendek karena lagi capek. Tapi aku tetep seneng kalo ada notif dari kamu.</p>
+<p class="sub r" style="--i:3">Adek juga jadi tau banyak soal kaka. Kapan kamu lagi semangat, kapan lagi pengen diem, sama hal apa yang bikin kamu mendadak bawel. Aku suka tau itu semua.</p>
+<p class="sub r" style="--i:3">Jadi makasih ya, kak. Buat yang kemarin, yang hari ini, sama yang nanti. Pelan pelan aja, yang penting kita masih mau bareng.</p><button class="btn r" id="ab" style="--i:4">LANJUT BACA +</button>`);
 H.push(`<span class="kk r" style="--i:0">SOAL KAMU</span><h2 class="r" style="--i:1">YANG AKU SUKA DARI KAMU.</h2>
 <div class="bento r" style="--i:2" id="bn">${C.loves.map((l,i)=>`<button class="bc c${i%3}" data-i="${i}"><small>0${i+1}</small><b>${l[0]}</b></button>`).join('')}</div>`);
 H.push(`<span class="kk r" style="--i:0">SOAL KITA</span><h2 class="r" style="--i:1">KENAPA MASIH KITA.</h2>
@@ -91,7 +95,7 @@ let cb=0;$('#cut').onclick=e=>{const el=$('#cut');el.classList.remove('bn');void
 $('#sts').innerHTML=C.stats.map((s,i)=>`<div class="st" data-i="${i}"><b>${s.n}</b><small>${s.l}</small></div>`).join('');
 $$('.st').forEach(s=>s.onclick=e=>{toast(C.stats[s.dataset.i].m);burst(e.clientX,e.clientY,20)});
 $('#fr').onclick=e=>{burst(e.clientX,e.clientY,30);toast('Adek suka foto ini.')};
-$('#ab').onclick=()=>md('TENTANG KITA','Adek sama kaka, dua bulan.',C.aboutLong,'UDAH BACA');
+$('#ab').onclick=()=>md('TENTANG KITA','Adek sama kaka, dua bulan.',['Awalnya kita cuma ngobrol biasa. Lama lama jadi kebiasaan, terus sekarang rasanya ada yang kurang kalo belum chat kamu.','Makasih ya kak udah bikin dua bulan ini enak buat diinget.'],'UDAH BACA');
 // ===== slide 3 =====
 $$('.bc').forEach(b=>b.onclick=()=>{const l=C.loves[b.dataset.i];md('SOAL KAMU','0'+(+b.dataset.i+1)+'. '+l[0],[l[1]],'OKE ✓')});
 // ===== slide 4 =====
