@@ -46,7 +46,7 @@ const mid=()=>burst(innerWidth/2,innerHeight/2,130);
 // ===== build sections =====
 const H=[];
 H.push(`<span class="chip r" style="--i:0">${days} DAYS WITH YOU</span>
-<div class="hr r" style="--i:1"><div class="stp"></div><h1 style="font-size:clamp(34px,11vw,52px)">TWO<br>MONTHS.<br>STILL US.</h1><img class="cut" id="cut" src="${C.photos.cover}" width="529" height="640" alt=""></div>
+<div class="hr r" style="--i:1"><div class="stp"></div><h1>TWO<br>MONTHS.<br>STILL US.</h1><img class="cut" id="cut" src="${C.photos.cover}" width="529" height="640" alt=""></div>
 <p class="hi r" style="--i:2">Hai kaka.</p>
 <p class="lead r" style="--i:3">Udah dua bulan aja. Banyak cerita yang udah kita lewatin, dari yang lucu sampe yang random. Dan adek masih seneng sama kaka.</p>
 <button class="btn r" id="go" style="--i:4">BUKA CERITA KITA ♡</button>`);
