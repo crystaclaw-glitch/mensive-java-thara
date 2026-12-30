@@ -4,31 +4,31 @@ const ANNIVERSARY_CONFIG={
  months:2, mensiveDate:"31 Desember 2026",
  photos:{cover:"images/photo-1.png",framed:"images/photo-2.jpg",halfBody:"images/photo-3.jpg"},
  // {pn}=nama pasangan, {my}=namamu, {days}=jumlah hari, {start}=tanggal jadian
- stats:[{n:"02",l:"BULAN",m:"Udah {days} hari nih adek sama kaka, dari {start}."},{n:"∞",l:"CERITA",m:"Ngomong sama kamu tuh ada aja bahasannya."},{n:"1",l:"ORANG",m:"Ya kaka doang."},{n:"+++",l:"NANTI",m:"Adek masih mau lama sama kamu."}],
- aboutLong:["Kita ga selalu sepemikiran, tapi masih bisa diomongin bareng.","Buat adek, kaka masih mau cerita dan dengerin aku aja udah cukup."],
+ stats:[{n:"02",l:"BULAN",m:"Udah {days} hari nih kaka sama adek, dari {start}."},{n:"∞",l:"CERITA",m:"Ngomong sama kamu tuh ada aja bahasannya."},{n:"1",l:"ORANG",m:"Ya adek doang."},{n:"+++",l:"NANTI",m:"Kaka masih mau lama sama kamu."}],
+ aboutLong:["Kita ga selalu sepemikiran, tapi masih bisa diomongin bareng.","Buat kaka, adek masih mau cerita dan dengerin aku aja udah cukup."],
  loves:[
-  ["Perhatiannya kaka.","Kamu suka nanyain aku udah makan belum. Simpel sih, tapi adek suka ditanyain gitu."],
+  ["Perhatiannya adek.","Kamu suka nanyain aku udah makan belum. Simpel sih, tapi kaka suka ditanyain gitu."],
   ["Kebiasaan kamu.","Aku udah mulai hafal nih."],
   ["Lucunya kamu.","Kadang kamu ga niat ngelucu juga aku tetep ketawa."],
-  ["Sabarnya kaka.","Adek tau aku kadang ngeselin, makasih ya kaka masih sabar."],
+  ["Sabarnya adek.","Kaka tau aku kadang ngeselin, makasih ya adek masih sabar."],
   ["Bikin tenang.","Kalo sama kamu tuh aku bisa santai aja, ga usah jaim."],
-  ["Cara kamu sayang.","Ga selalu diomongin, tapi adek berasa kok."],
-  ["Ada kaka.","Lagi capek terus ada kamu tuh rasanya mendingan."],
-  ["Hal kecil.","Mungkin kaka udah lupa, tapi aku masih inget."]],
+  ["Cara kamu sayang.","Ga selalu diomongin, tapi kaka berasa kok."],
+  ["Ada adek.","Lagi capek terus ada kamu tuh rasanya mendingan."],
+  ["Hal kecil.","Mungkin adek udah lupa, tapi aku masih inget."]],
  reasons:[
   ["Masih mau usaha","Kalo lagi beda pendapat, kita tetep cari jalannya.","Diem dulu bentar gapapa, abis itu ngomong lagi."],
-  ["Ga saling ngekang","Kaka punya kesibukan, adek juga punya.","Nanti kalo udah senggang, cerita lagi."],
-  ["Yang receh aja","Chat biasa, bahas hal random.","Keliatannya gitu doang, tapi adek nungguin loh."],
-  ["Sama sama belajar","Aku belum selalu bener, kamu juga.","Pelan pelan aja ya kak, adek juga lagi belajar ngertiin kamu."],
-  ["Masih mau kaka","Udah dua bulan, adek masih pengen kenal kamu.","Masih banyak yang pengen aku tau."]],
+  ["Ga saling ngekang","Adek punya kesibukan, kaka juga punya.","Nanti kalo udah senggang, cerita lagi."],
+  ["Yang receh aja","Chat biasa, bahas hal random.","Keliatannya gitu doang, tapi kaka nungguin loh."],
+  ["Sama sama belajar","Aku belum selalu bener, kamu juga.","Pelan pelan aja ya dek, kaka juga lagi belajar ngertiin kamu."],
+  ["Masih mau adek","Udah dua bulan, kaka masih pengen kenal kamu.","Masih banyak yang pengen aku tau."]],
  requests:[
-  ["Manjanya jangan malem doang.","Siang juga mau.","Kalo malem kamu manja banget, aku suka. Siang juga boleh kok."],
-  ["Chat aku duluan.","Sesekali aja.","Kalo lagi kepikiran adek, chat aja. Ga usah nunggu ada perlunya."],
+  ["Manjanya jangan sesuai mood.","Setiap saat juga boleh.","Manjanya ga usah nunggu mood dulu ya. Setiap saat juga boleh, aku malahan suka."],
+  ["Chat aku duluan.","Sesekali aja.","Kalo lagi kepikiran kaka, chat aja. Ga usah nunggu ada perlunya."],
   ["Cerita yang banyak.","Apa aja boleh.","Lagi kesel, lagi seneng, ceritain aja ke aku."],
   ["Bagi lagu dong.","Satu aja gapapa.","Kalo ada lagu yang lagi sering kamu dengerin, kirim ke aku ya. Aku pengen dengerin juga."],
-  ["Gini terus ya.","Jangan pas tanggal 31 doang.","Hari biasa juga adek mau dimanisin sama kaka."]],
- wishes:[["Banyak ketawa.","Semoga kita ga kehabisan bahan."],["Banyak mabar.","Menang kalah gapapa, yang penting bareng."],["Lebih sabar.","Adek juga, bukan kaka doang."],["Saling ngerti.","Biar ga gampang salah paham."],["Chat terus.","Semoga kita ga kehabisan topik."],["Banyak SS.","Nanti kita liatin lagi bareng."],["Lama bareng.","Semoga kaka sama adek awet ya."]],
- finalNote:"Makasih ya kak udah baca sampe sini.\n\nMakasih juga buat dua bulan ini. Kamu udah sabar, udah dengerin, udah nemenin aku.\n\nKalo nanti ada ribut dikit, kita omongin baik baik ya.\n\nHappy 2nd mensive, kaka.\n\n— {my}"
+  ["Gini terus ya.","Jangan pas tanggal 31 doang.","Hari biasa juga kaka mau dimanisin sama adek."]],
+ wishes:[["Banyak ketawa.","Semoga kita ga kehabisan bahan."],["Banyakin nobar.","Filmnya apa aja gapapa, yang penting nontonnya bareng."],["Lebih sabar.","Kaka juga, bukan adek doang."],["Saling ngerti.","Biar ga gampang salah paham."],["Chat terus.","Semoga kita ga kehabisan topik."],["Banyak SS.","Nanti kita liatin lagi bareng."],["Lama bareng.","Semoga adek sama kaka awet ya."]],
+ finalNote:"Makasih ya dek udah baca sampe sini.\n\nMakasih juga buat dua bulan ini. Kamu udah sabar, udah dengerin, udah nemenin aku.\n\nKalo nanti ada ribut dikit, kita omongin baik baik ya.\n\nHappy 2nd mensive, adek.\n\n— {my}"
 };
 // ===== helpers =====
 const C=ANNIVERSARY_CONFIG,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],rnd=a=>a[Math.random()*a.length|0],vib=n=>navigator.vibrate&&navigator.vibrate(n);
@@ -47,25 +47,29 @@ const mid=()=>burst(innerWidth/2,innerHeight/2,130);
 const H=[];
 H.push(`<span class="chip r" style="--i:0">${days} DAYS WITH YOU</span>
 <div class="hr r" style="--i:1"><div class="stp"></div><h1>TWO<br>MONTHS.<br>STILL US.</h1><img class="cut" id="cut" src="${C.photos.cover}" width="529" height="640" alt=""></div>
-<p class="hi r" style="--i:2">Hai kaka.</p>
-<p class="lead r" style="--i:3">Udah dua bulan aja. Banyak cerita yang udah kita lewatin, dari yang lucu sampe yang random. Dan adek masih seneng sama kaka.</p>
+<p class="hi r" style="--i:2">Hai adek.</p>
+<p class="lead r" style="--i:3">Udah dua bulan aja. Banyak cerita yang udah kita lewatin, dari yang lucu sampe yang random. Dan kaka masih seneng sama adek.</p>
 <button class="btn r" id="go" style="--i:4">BUKA CERITA KITA ♡</button>`);
 H.push(`<span class="kk r" style="--i:0">TENTANG KITA</span><h2 class="r" style="--i:1">BARU DUA BULAN, CERITANYA UDAH BANYAK.</h2>
 <div class="row r" style="--i:2"><div class="fr" id="fr"><img src="${C.photos.framed}" alt=""></div><div class="sts" id="sts"></div></div>
 <p class="sub r" style="--i:3">${T(C.aboutLong[0])}</p>
 <p class="sub r" style="--i:3">${T(C.aboutLong[1])}</p>
 <p class="sub r" style="--i:3">Kalo diinget inget, dua bulan ini isinya macem macem. Ada hari yang rame banget sama cerita, ada juga yang cuma saling bales pendek karena lagi capek. Tapi aku tetep seneng kalo ada notif dari kamu.</p>
-<p class="sub r" style="--i:3">Adek juga jadi tau banyak soal kaka. Kapan kamu lagi semangat, kapan lagi pengen diem, sama hal apa yang bikin kamu mendadak bawel. Aku suka tau itu semua.</p>
-<p class="sub r" style="--i:3">Jadi makasih ya, kak. Buat yang kemarin, yang hari ini, sama yang nanti. Pelan pelan aja, yang penting kita masih mau bareng.</p><button class="btn r" id="ab" style="--i:4">LANJUT BACA +</button>`);
+<p class="sub r" style="--i:3">Kaka juga jadi tau banyak soal adek. Kapan kamu lagi semangat, kapan lagi pengen diem, sama hal apa yang bikin kamu mendadak bawel. Aku suka tau itu semua.</p>
+<p class="sub r" style="--i:3">Jadi makasih ya, dek. Buat yang kemarin, yang hari ini, sama yang nanti. Pelan pelan aja, yang penting kita masih mau bareng.</p><button class="btn r" id="ab" style="--i:4">LANJUT BACA +</button>`);
 H.push(`<span class="kk r" style="--i:0">SOAL KAMU</span><h2 class="r" style="--i:1">YANG AKU SUKA DARI KAMU.</h2>
 <div class="bento r" style="--i:2" id="bn">${C.loves.map((l,i)=>`<button class="bc c${i%3}" data-i="${i}"><small>0${i+1}</small><b>${l[0]}</b></button>`).join('')}</div>`);
 H.push(`<span class="kk r" style="--i:0">SOAL KITA</span><h2 class="r" style="--i:1">KENAPA MASIH KITA.</h2>
 <div class="rvs r" style="--i:2" id="rvs">${C.reasons.map((v,i)=>`<div class="rv" data-i="${i}"><div class="s">★★★★★</div><h4>0${i+1}. ${v[0]}</h4><p>${v[1]}</p><p class="lg">${v[2]}</p></div>`).join('')}</div>`);
-H.push(`<span class="kk r" style="--i:0">TITIPAN KECIL</span><h2 class="r" style="--i:1">BOLEH MINTA NGGAK?</h2><p class="sub r" style="--i:2"><i>Ga komplain kok, adek cuma mau nitip.</i> <b id="rc">0/${C.requests.length}</b></p>
+H.push(`<span class="kk r" style="--i:0">TITIPAN KECIL</span><h2 class="r" style="--i:1">BOLEH MINTA NGGAK?</h2><p class="sub r" style="--i:2"><i>Ga komplain kok, kaka cuma mau nitip.</i> <b id="rc">0/${C.requests.length}</b></p>
 <div class="rvs r" style="--i:3" id="rqs">${C.requests.map((v,i)=>`<div class="rq" data-i="${i}"><b>0${i+1}</b><div>${v[0]}<small>${v[1]}</small></div></div>`).join('')}</div>`);
 H.push(`<span class="kk r" style="--i:0">TETAP FAVORIT</span><h2 class="r" style="--i:1">MASIH KAMU.</h2>
-<div class="fav r" style="--i:2"><div class="ph3" id="ph3"><img src="${C.photos.halfBody}" alt=""></div><p class="sub" style="font-size:12.5px;line-height:1.55">Makasih ya kak udah nemenin dan nyempetin waktu buat aku. Kita pelan pelan aja.</p></div>
-<div class="qt r" id="qt" style="--i:3">Ga ngapa ngapain juga gapapa, asal sama kaka.</div>`);
+<div class="fav r" style="--i:2"><div class="ph3" id="ph3"><img src="${C.photos.halfBody}" alt=""></div><p class="sub" style="font-size:12.5px;line-height:1.55">Makasih ya dek udah nemenin dan nyempetin waktu buat aku. Kita pelan pelan aja.</p></div>
+<p class="sub r" style="--i:2">Sampe sekarang adek masih jadi yang paling kaka cari. Abis bangun, pas lagi senggang, sama kalo ada hal lucu yang pengen langsung diceritain.</p>
+<p class="sub r" style="--i:2">Kaka suka cara kamu ngetik, cara kamu cerita, bahkan pas kamu lagi ga jelas. Ada aja yang bikin aku senyum sendiri liat layar.</p>
+<p class="sub r" style="--i:2">Kalo kamu lagi capek atau lagi ga mood, gapapa kok. Ga usah pura pura seneng di depan aku. Bilang aja, nanti kaka temenin pelan pelan.</p>
+<p class="sub r" style="--i:2">Jadi tenang aja ya dek, dua bulan ini ga bikin kaka bosen. Malah makin pengen tau kamu.</p>
+<div class="qt r" id="qt" style="--i:3">Ga ngapa ngapain juga gapapa, asal sama adek.</div>`);
 H.push(`<span class="kk r" style="--i:0">HABIS INI</span><h2 class="r" style="--i:1">LANJUT BULAN KETIGA.</h2>
 <p class="sub r" style="--i:2;font-size:12.5px">Ke depannya kita belum tau bakal gimana. Kalo ada apa apa, omongin aja ya, jangan ngilang.</p>
 <div class="chs r" style="--i:3" id="chs">${C.wishes.map((w,i)=>`<button class="ch" data-i="${i}">${w[0]}</button>`).join('')}</div>
@@ -89,25 +93,25 @@ addEventListener('keydown',e=>{if(e.key=='ArrowRight')go(c+1);if(e.key=='ArrowLe
 let tx=0;addEventListener('touchstart',e=>tx=e.target.closest('#md,#menu')?null:e.touches[0].clientX,{passive:true});addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>70)go(c+(d<0?1:-1))});
 show(0);
 // ===== slide 1: easter eggs =====
-let lg=0;$('#logo').onclick=()=>{lg++;if(lg<5)toast((5-lg)+' ketukan lagi.');else{lg=0;mid();md('SECRET #1','Ketahuan, kamu kepo!',['Ih kaka nemu aja.','Yaudah, adek sayang kamu.'])}};
-let cb=0;$('#cut').onclick=e=>{const el=$('#cut');el.classList.remove('bn');void el.offsetWidth;el.classList.add('bn');setTimeout(()=>el.classList.remove('bn'),650);cb++;burst(e.clientX,e.clientY,40);toast(['Iya kak, halo.','Dipencet mulu nih.','Udah, lanjut baca sana.'][cb%3])};
+let lg=0;$('#logo').onclick=()=>{lg++;if(lg<5)toast((5-lg)+' ketukan lagi.');else{lg=0;mid();md('SECRET #1','Ketahuan, kamu kepo!',['Ih adek nemu aja.','Yaudah, kaka sayang kamu.'])}};
+let cb=0;$('#cut').onclick=e=>{const el=$('#cut');el.classList.remove('bn');void el.offsetWidth;el.classList.add('bn');setTimeout(()=>el.classList.remove('bn'),650);cb++;burst(e.clientX,e.clientY,40);toast(['Iya dek, halo.','Dipencet mulu nih.','Udah, lanjut baca sana.'][cb%3])};
 // ===== slide 2 =====
 $('#sts').innerHTML=C.stats.map((s,i)=>`<div class="st" data-i="${i}"><b>${s.n}</b><small>${s.l}</small></div>`).join('');
 $$('.st').forEach(s=>s.onclick=e=>{toast(C.stats[s.dataset.i].m);burst(e.clientX,e.clientY,20)});
-$('#fr').onclick=e=>{burst(e.clientX,e.clientY,30);toast('Adek suka foto ini.')};
-$('#ab').onclick=()=>md('TENTANG KITA','Adek sama kaka, dua bulan.',['Awalnya kita cuma ngobrol biasa. Lama lama jadi kebiasaan, terus sekarang rasanya ada yang kurang kalo belum chat kamu.','Makasih ya kak udah bikin dua bulan ini enak buat diinget.'],'UDAH BACA');
+$('#fr').onclick=e=>{burst(e.clientX,e.clientY,30);toast('Kaka suka foto ini.')};
+$('#ab').onclick=()=>md('TENTANG KITA','Kaka sama adek, dua bulan.',['Awalnya kita cuma ngobrol biasa. Lama lama jadi kebiasaan, terus sekarang rasanya ada yang kurang kalo belum chat kamu.','Makasih ya dek udah bikin dua bulan ini enak buat diinget.'],'UDAH BACA');
 // ===== slide 3 =====
 $$('.bc').forEach(b=>b.onclick=()=>{const l=C.loves[b.dataset.i];md('SOAL KAMU','0'+(+b.dataset.i+1)+'. '+l[0],[l[1]],'OKE ✓')});
 // ===== slide 4 =====
 $$('.rv').forEach(r=>r.onclick=e=>{const o=r.classList.contains('on');$$('.rv').forEach(v=>v.classList.remove('on'));if(!o){r.classList.add('on');burst(e.clientX,e.clientY,20)}vib(10)});
 // ===== slide 5 =====
-let nt=0;$$('.rq').forEach(r=>r.onclick=()=>{const q=C.requests[r.dataset.i];md('TITIPAN KECIL','0'+(+r.dataset.i+1)+'. '+q[0],[q[2]],r.classList.contains('ok')?'SIAP, LAGI':'IYA, DEAL ✓',()=>{if(!r.classList.contains('ok')){r.classList.add('ok');nt++;$('#rc').textContent=nt+'/'+C.requests.length;burst(innerWidth/2,innerHeight/2,60);if(nt==C.requests.length){setTimeout(mid,300);toast('Udah adek catet semua ya kak.')}}})});
+let nt=0;$$('.rq').forEach(r=>r.onclick=()=>{const q=C.requests[r.dataset.i];md('TITIPAN KECIL','0'+(+r.dataset.i+1)+'. '+q[0],[q[2]],r.classList.contains('ok')?'SIAP, LAGI':'IYA, DEAL ✓',()=>{if(!r.classList.contains('ok')){r.classList.add('ok');nt++;$('#rc').textContent=nt+'/'+C.requests.length;burst(innerWidth/2,innerHeight/2,60);if(nt==C.requests.length){setTimeout(mid,300);toast('Udah kaka catet semua ya dek.')}}})});
 // ===== slide 6 =====
 $('#ph3').onclick=e=>{burst(e.clientX,e.clientY,50);toast('Yang ini juga aku suka.')};
-let qc=0;$('#qt').onclick=e=>{qc++;burst(e.clientX,e.clientY,30);if(qc==3){qc=0;mid();md('SECRET #2','Nemu lagi, pintar!',['Ketemu juga kan.','Adek kangen kaka nih.'])}else toast('Coba lagi.')};
+let qc=0;$('#qt').onclick=e=>{qc++;burst(e.clientX,e.clientY,30);if(qc==3){qc=0;mid();md('SECRET #2','Nemu lagi, pintar!',['Ketemu juga kan.','Kaka kangen adek nih.'])}else toast('Coba lagi.')};
 // ===== slide 7 =====
 let wc=0;$$('.ch').forEach(h=>h.onclick=e=>{const w=C.wishes[h.dataset.i];if(!h.classList.contains('on')){h.classList.add('on');wc++;if(wc==C.wishes.length){setTimeout(mid,300)}}toast(w[1]);burst(e.clientX,e.clientY,20)});
-$('#lm').onclick=()=>{mid();md('ONE LAST THING','Buat kaka',C.finalNote.split('\n\n'),'AKU TERIMA ♡',()=>burst(innerWidth/2,innerHeight/2,150))};
+$('#lm').onclick=()=>{mid();md('ONE LAST THING','Buat adek',C.finalNote.split('\n\n'),'AKU TERIMA ♡',()=>burst(innerWidth/2,innerHeight/2,150))};
 // ===== ambient + cursor + tap =====
 setInterval(()=>{if(document.hidden)return;const h=document.createElement('span');h.className='fd';h.textContent=rnd(['✦','○','◇']);const d=8+Math.random()*6;h.style.cssText=`left:${Math.random()*100}%;font-size:${12+Math.random()*14}px;animation-duration:${d}s;--dx:${(Math.random()-.5)*100}px`;$('#fx').appendChild(h);setTimeout(()=>h.remove(),d*1000)},1000);
 addEventListener('pointerdown',e=>{if(e.target.closest('#ui,#md'))return;const p=document.createElement('span');p.className='pp';p.textContent=rnd(['✦','+','○']);p.style.left=e.clientX+'px';p.style.top=e.clientY+'px';document.body.appendChild(p);setTimeout(()=>p.remove(),900)});
