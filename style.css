@@ -61,3 +61,4 @@ h2{font:700 clamp(24px,7.6vw,34px)/1.02 Oswald,sans-serif;letter-spacing:.01em;t
 @media(pointer:fine){#cur{display:block}}
 @media(min-width:700px){.slide{max-width:520px;margin:0 auto;left:0;right:0;border-left:1px solid #6a1a2222;border-right:1px solid #6a1a2222}}
 @media(max-height:720px){h2{font-size:clamp(22px,6.8vw,29px)}.slide{gap:6px}.ch{padding:6px 12px;min-height:34px}.fin{font-size:clamp(20px,6.4vw,26px)}.slide .sub{font-size:12px!important;line-height:1.45}.btn{min-height:44px;padding:11px 24px}}
+.slide[data-i="1"]>*{flex-shrink:0}
